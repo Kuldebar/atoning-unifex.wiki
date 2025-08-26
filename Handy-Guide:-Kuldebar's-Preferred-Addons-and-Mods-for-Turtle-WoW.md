@@ -90,4 +90,6 @@ A curated list for Turtle WoW players
 ## Further Information
 
 - **[RetroCro's Guide](https://github.com/RetroCro/TurtleWoW-Mods):** Guide to Turtle WoW essentials and mods.
-- **[Turtle WoW Wiki Addon's Page](https://turtle-wow.fandom.com/wiki/Addons):** Additional addon resources.
+- **[Turtle WoW Wiki Addon's Page](https://github.com/Meridaw/Vanilla-Macros) Page](https://turtle-wow.fandom.com/wiki/Addons):** Additional addon resources.
+- **[Vanilla-Macros](https://github.com/Meridaw/Vanilla-Macros):** Vanilla 1.12 Macro Project- Inspiration and guidance for macro making.
+
