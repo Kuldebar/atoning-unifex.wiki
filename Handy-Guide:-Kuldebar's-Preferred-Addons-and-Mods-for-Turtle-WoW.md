@@ -46,13 +46,13 @@ A curated list for Turtle WoW players
 
 ## Special Mods and Related Addons
 
-- **[UnitXP_SP3 Mod](https://github.com/allfoxwy/UnitXP_SP3):** 
+- **[UnitXP_SP3 Mod](https://github.com/allfoxwy/UnitXP_SP3):** An attempt to make Vanilla 1.12 modern...
 - **[UnitXP_SP3_Addon](https://github.com/allfoxwy/UnitXP_SP3_Addon):** Supports UnitXP SP3 mod for Vanilla WoW 1.12.
-- **[Superwow Mod](https://github.com/balakethelock/SuperWoW):** 
+- **[Superwow Mod](https://github.com/balakethelock/SuperWoW):** Mod made for fixing client bugs and expanding the lua-based API used by user interface addons
 - **[SuperAPI](https://github.com/balakethelock/SuperAPI):** Companion addon for Superwow mod.
-- **[Nampower Mod](https://github.com/pepopo978/nampower):** 
+- **[Nampower Mod](https://github.com/pepopo978/nampower):** Added spell queuing, automatic retry on error, and quickcasting with lots of customization
 - **[NampowerSettings](https://github.com/pepopo978/Nampowersettings):** In-game settings for Nampower mod.
-- **[perf_boost mod](https://github.com/pepopo978/perf_boost):** 
+- **[perf_boost mod](https://github.com/pepopo978/perf_boost):** A performance optimization DLL for World of Warcraft 1.12.1 that provides advanced render distance controls to improve FPS in crowded areas and in raids
 - **[PerfBoostSettings](https://github.com/pepopo978/PerfBoostSettings):** Configuration for perf_boost mod.
 
 ## Class/Profession/Role Specific Addons
