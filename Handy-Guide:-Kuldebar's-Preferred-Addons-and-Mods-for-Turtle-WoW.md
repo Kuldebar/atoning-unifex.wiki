@@ -1,3 +1,5 @@
+# Kuldebar's Preferred Addons and Mods for Turtle WoW
+
 A curated list for Turtle WoW players  
 *8/26/2025*
 
@@ -5,13 +7,16 @@ A curated list for Turtle WoW players
 
 ## General Addons
 
-- **[Atlas](https://github.com/Otari98/Atlas):** View dungeon maps, battlegrounds, flight paths, and more.
-- **[AtlasLoot](https://github.com/Otari98/AtlasLoot):** Browse boss loot, enchants, crafted items, and rewards.
+- **[Atlas](https://github.com/Otari98/Atlas):** View dungeon maps, battlegrounds, flight paths, and more.  
+  ![Atlas screenshot](https://github.com/Kuldebar/atoning-unifex/blob/70056411c161a04d11d2f780b25837ad798b794b/Atlas.png)
+- **[AtlasLoot](https://github.com/Otari98/AtlasLoot):** Browse boss loot, enchants, crafted items, and rewards.  
+  ![AtlasLoot screenshot](https://github.com/Kuldebar/atoning-unifex/blob/70056411c161a04d11d2f780b25837ad798b794b/AtlasLoot.png)
 - **[AtlasQuest](https://github.com/Otari98/AtlasQuest):** View dungeon quests in game.
 - **[AutoDB2](https://github.com/refaim/AutoDB2):** Auto-runs pfQuest commands on login (e.g., `/db query`).
 - **[aux-addon](https://github.com/gwetchen/aux-addon):** Auction House addon for Turtle WoW.
 - **[Bagshui](https://github.com/veechs/Bagshui):** Inventory management for Vanilla/Turtle WoW.
-- **[BigWigs](https://github.com/pepopo978/BigWigs):** Predicts AI behavior for better performance.
+  ![Bagshui screenshot](https://github.com/Kuldebar/atoning-unifex/blob/70056411c161a04d11d2f780b25837ad798b794b/BagShui.png)
+- **[BigWigs](https://github.com/pepopo978/BigWigs):** Predicts AI behavior for better performance.  
 - **[Cursive](https://github.com/pepopo978/Cursive):** Tracks curses and auto-curses targets.
 - **[CursivePlates](https://github.com/goajos/CursivePlates):** Combines Cursive DoT tracking with pfUI nameplates.
 - **[Flyout](https://github.com/luskanek/Flyout):** Mimics later expansion flyout feature for actionbars.
@@ -31,8 +36,10 @@ A curated list for Turtle WoW players
 - **[ModernMapMarkers](https://github.com/tilare/ModernMapMarkers):** Marks dungeons, raids, and transports on map.
 - **[MoveAnything](https://github.com/GryllsAddons/MoveAnything):** Moves UI elements pfUI can’t.
 - **[pfQuest](https://github.com/shagu/pfQuest):** Quest helper and database.
+  ![pfQuest screenshot](https://github.com/Kuldebar/atoning-unifex/blob/70056411c161a04d11d2f780b25837ad798b794b/pfQuest.png)
 - **[pfQuest-turtle](https://github.com/shagu/pfQuest-turtle):** Turtle WoW support for pfQuest.
-- **[pfUI](https://github.com/shagu/pfUI):** Replaces default UI with flexible options.
+- **[pfUI](https://github.com/shagu/pfUI):** Replaces default UI with flexible options.  
+  ![pfUI screenshot](https://github.com/Kuldebar/atoning-unifex/blob/70056411c161a04d11d2f780b25837ad798b794b/pfUI.png)
 - **[pfUI-turtle](https://github.com/doorknob6/pfUI-turtle):** Adds Turtle WoW skins and class behaviors.
 - **[PizzaSlices](https://github.com/Pizzahawaiii/PizzaSlices):** Adds ringmenu without using action buttons.
 - **[ProcDoc](https://github.com/wsmaxcy/ProcDoc):** Shows visuals for instant/free-cast buffs.
@@ -46,13 +53,13 @@ A curated list for Turtle WoW players
 
 ## Special Mods and Related Addons
 
-- **[UnitXP_SP3 Mod](https://github.com/allfoxwy/UnitXP_SP3):** An attempt to make Vanilla 1.12 modern...
+- **[UnitXP_SP3 Mod](https://github.com/allfoxwy/UnitXP_SP3):** Modernizes Vanilla WoW 1.12.
 - **[UnitXP_SP3_Addon](https://github.com/allfoxwy/UnitXP_SP3_Addon):** Supports UnitXP SP3 mod for Vanilla WoW 1.12.
-- **[Superwow Mod](https://github.com/balakethelock/SuperWoW):** Mod made for fixing client bugs and expanding the lua-based API used by user interface addons
+- **[Superwow Mod](https://github.com/balakethelock/SuperWoW):** Fixes client bugs and expands Lua-based API for addons.
 - **[SuperAPI](https://github.com/balakethelock/SuperAPI):** Companion addon for Superwow mod.
-- **[Nampower Mod](https://github.com/pepopo978/nampower):** Added spell queuing, automatic retry on error, and quickcasting with lots of customization
+- **[Nampower Mod](https://github.com/pepopo978/nampower):** Adds spell queuing, auto-retry, and quickcasting with customization.
 - **[NampowerSettings](https://github.com/pepopo978/Nampowersettings):** In-game settings for Nampower mod.
-- **[perf_boost mod](https://github.com/pepopo978/perf_boost):** A performance optimization DLL for World of Warcraft 1.12.1 that provides advanced render distance controls to improve FPS in crowded areas and in raids
+- **[perf_boost mod](https://github.com/pepopo978/perf_boost):** Optimizes performance with render distance controls for better FPS.
 - **[PerfBoostSettings](https://github.com/pepopo978/PerfBoostSettings):** Configuration for perf_boost mod.
 
 ## Class/Profession/Role Specific Addons
@@ -77,11 +84,13 @@ A curated list for Turtle WoW players
 
 ### Healer
 
-- **[QuickHeal](https://github.com/jrc13245/QuickHeal):** Heals without manual targeting or deselecting enemies.
+- **[QuickHeal](https://github.com/jrc13245/QuickHeal):** Heals without manual targeting or deselecting enemies.  
+  ![QuickHeal screenshot](https://raw.githubusercontent.com/<username>/<repository>/main/images/quickheal.png)
 
 ### Fishing
 
-- **[FishingBuddy](https://github.com/Lexiebean/FishingBuddy):** Fishing addon for Turtle WoW.
+- **[FishingBuddy](https://github.com/Lexiebean/FishingBuddy):** Fishing addon for Turtle WoW.  
+  ![FishingBuddy screenshot](https://raw.githubusercontent.com/<username>/<repository>/main/images/fishingbuddy.png)
 
 ### Enchanting
 
@@ -91,5 +100,4 @@ A curated list for Turtle WoW players
 
 - **[RetroCro's Guide](https://github.com/RetroCro/TurtleWoW-Mods):** Guide to Turtle WoW essentials and mods.
 - **[Turtle WoW Wiki Addon's Page](https://turtle-wow.fandom.com/wiki/Addons):** Additional addon resources.
-- **[Vanilla-Macros](https://github.com/Meridaw/Vanilla-Macros):** Vanilla 1.12 Macro Project- Inspiration and guidance for macro making.
-
+- **[Vanilla-Macros](https://github.com/Meridaw/Vanilla-Macros):** Inspiration and guidance for Vanilla 1.12 macros.
