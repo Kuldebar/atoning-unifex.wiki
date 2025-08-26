@@ -2,7 +2,7 @@
 
 A curated list for Turtle WoW players  
 *8/26/2025*
-
+  ![Addons screenshot](https://github.com/Kuldebar/atoning-unifex/blob/84025aecbe422fc7137a052b486e2debdc6429cc/Addons.png)
 > **Note:** Check each link for installation guidance. All addons/mods here are compatible, but be cautious when selecting individual items to ensure requirements are met.
 
 ## General Addons
@@ -61,6 +61,7 @@ A curated list for Turtle WoW players
 - **[NampowerSettings](https://github.com/pepopo978/Nampowersettings):** In-game settings for Nampower mod.
 - **[perf_boost mod](https://github.com/pepopo978/perf_boost):** Optimizes performance with render distance controls for better FPS.
 - **[PerfBoostSettings](https://github.com/pepopo978/PerfBoostSettings):** Configuration for perf_boost mod.
+  ![DLLS.TXT screenshot](https://github.com/Kuldebar/atoning-unifex/blob/84025aecbe422fc7137a052b486e2debdc6429cc/Mod_Dlls.png)
 
 ## Class/Profession/Role Specific Addons
 
