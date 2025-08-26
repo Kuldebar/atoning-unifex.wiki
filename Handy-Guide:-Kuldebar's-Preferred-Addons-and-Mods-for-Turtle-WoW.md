@@ -57,7 +57,7 @@ A curated list for Turtle WoW players
 
 ## Class/Profession/Role Specific Addons
 
-*Not an exhaustive list, but comprehensive!*
+*Not an exhaustive list, nor comprehensive!*
 
 ### Hunter
 
