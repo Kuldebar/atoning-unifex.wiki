@@ -10,7 +10,7 @@ A curated list for Turtle WoW players
 - **[Atlas](https://github.com/Otari98/Atlas):** View dungeon maps, battlegrounds, flight paths, and more.  
   ![Atlas screenshot](https://github.com/Kuldebar/atoning-unifex/blob/70056411c161a04d11d2f780b25837ad798b794b/Atlas.png)
 - **[AtlasLoot](https://github.com/Otari98/AtlasLoot):** Browse boss loot, enchants, crafted items, and rewards.  
-  ![AtlasLoot screenshot](https://github.com/Kuldebar/atoning-unifex/blob/70056411c161a04d11d2f780b25837ad798b794b/AtlasLoot.png)
+  ![AtlasLoot screenshot](https://github.com/Kuldebar/atoning-unifex/blob/345e96acb38792288f47809894b3ecf39833d56b/AtlasLoot1.png)
 - **[AtlasQuest](https://github.com/Otari98/AtlasQuest):** View dungeon quests in game.
 - **[AutoDB2](https://github.com/refaim/AutoDB2):** Auto-runs pfQuest commands on login (e.g., `/db query`).
   ![AutoDB2 screenshot](https://github.com/Kuldebar/atoning-unifex/blob/9680c2cc6e38c7d2bb33c61fce16a05e894def2d/AutoDB2.png)
