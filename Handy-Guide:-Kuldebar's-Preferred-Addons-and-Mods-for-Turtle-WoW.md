@@ -1,5 +1,3 @@
-# Kuldebar's Preferred Addons and Mods for Turtle WoW
-
 A curated list for Turtle WoW players  
 *8/26/2025*
 
