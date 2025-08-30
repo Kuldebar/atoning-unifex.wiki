@@ -69,7 +69,7 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 
 ## Special Mods and Related Addons
 
-- **[UnitXP_SP3 Mod](https://github.com/allfoxwy/UnitXP_SP3):** Modernizes Vanilla WoW 1.12.
+- **[UnitXP_SP3 Mod](https://github.com/allfoxwy/UnitXP_SP3):** Modernizes Vanilla WoW 1.12. [Backup](https://github.com/Kuldebar/atoning-unifex/blob/main/UnitXP_SP3_Backup.zip)
 - **[UnitXP_SP3_Addon](https://github.com/allfoxwy/UnitXP_SP3_Addon):** Supports UnitXP SP3 mod for Vanilla WoW 1.12.
 - **[Superwow Mod](https://github.com/balakethelock/SuperWoW):** Fixes client bugs and expands Lua-based API for addons.
 - **[SuperAPI](https://github.com/balakethelock/SuperAPI):** Companion addon for Superwow mod.
