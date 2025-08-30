@@ -13,7 +13,9 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 - [Special Mods and Related Addons](#special-mods-and-related-addons)
 - [Class/Profession/Role Specific Addons](#classprofessionrole-specific-addons)
 - [Alternative to pfUI](#alternative-to-pfui)
+- [An Awesome UI Font](#an-awesome-ui-font)
 - [Further Information](#further-information)
+
 
 ---
 
@@ -140,6 +142,10 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 - **[AutoRepair KC](https://legacy-wow.com/vanilla-addons/autorepair-kc/):** Attempts to Auto Repair your equipment when you visit an able vendor. 
 
 ---
+
+## An Awesome UI Font
+
+- **[Sniglet](https://github.com/Kuldebar/atoning-unifex/blob/3878dc8ed79313f768cbd66630b87d4b49d30be1/Sniglet.ttf):** A playful, rounded font perfect for Turtle-WoW and easy on the eyes. 
 
 ## Further Information
 
