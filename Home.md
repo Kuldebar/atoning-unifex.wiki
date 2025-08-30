@@ -125,9 +125,13 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 
 - **[ShaguTweaks-extras](https://github.com/shagu/ShaguTweaks-extras):** This addon extends the capabilities of [ShaguTweaks](https://github.com/shagu/ShaguTweaks) by offering optional modules that can be easily toggled on or off. 
 
-**Additional addons that will enhance DragonflightReloaded:**
+- **[ShaguPlates](https://github.com/shagu/ShaguPlates):** Nameplate addon featuring castbars, class colors and much more. Type /splates to show the settings. 
 
-- **[Tooltip Wrangler](https://legacy-wow.com/vanilla-addons/tooltip-wrangler/):** TAllows the user to move and anchor the tooltips freely about the screen. 
+**Optional addons that will enhance DragonflightReloaded:**
+
+- **[[Bongos](https://github.com/mrrosh/Bongos)](https://github.com/mrrosh/Bongos):** Movable bar framework.
+
+- **[Tooltip Wrangler](https://legacy-wow.com/vanilla-addons/tooltip-wrangler/):** TTW allows the user to move and anchor the tooltips freely about the screen. 
 
 - **[Fizzle](https://github.com/McPewPew/Fizzle):** Shows you an items durability values above the item in your character frame. It can show you either the raw values, or a percentage value. 
 
