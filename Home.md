@@ -121,7 +121,7 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonflight: Reloaded 2*. 
 
 - **[DragonflightReloaded](https://github.com/MtxGrower33/-DragonflightReloaded):** Modern UI replacement for WoW Classic (1.12), inspired by Dragonflight UI.  
-  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/DFR2.png" alt="Dragonflight Reloaded 2 UI" width="400">
+  <img src="https://github.com/Kuldebar/atoning-unifex/blob/0cbf39cc7e02f9d7fd0f481a5261fa57e3b3d656/DFR.jpg" alt="Dragonflight Reloaded 2 UI" width="400">
 
 - **[ShaguTweaks](https://github.com/shagu/ShaguTweaks):** A collection of tweaks and enhancements to the Default UI. 
 
@@ -135,6 +135,8 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 
 - **[Tooltip Wrangler](https://legacy-wow.com/vanilla-addons/tooltip-wrangler/):** TTW allows the user to move and anchor the tooltips freely about the screen. 
 
+- **[VCB](https://github.com/tdymel/VCB):** Vanilla Consolidate Buff-Frames (VCB) is a smart system to manage your buffs. 
+
 - **[Fizzle](https://github.com/McPewPew/Fizzle):** Shows you an items durability values above the item in your character frame. It can show you either the raw values, or a percentage value. 
 
 - **[EquipCompare](https://legacy-wow.com/vanilla-addons/equipcompare/):** Compare items easily with ones you have equipped. 
@@ -146,6 +148,7 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 ## An Awesome UI Font
 
 - **[Sniglet](https://github.com/Kuldebar/atoning-unifex/blob/main/Sniglet.zip):** A playful, rounded font perfect for Turtle-WoW and easy on the eyes. 
+  <img src="https://github.com/Kuldebar/atoning-unifex/blob/0cbf39cc7e02f9d7fd0f481a5261fa57e3b3d656/sniglet_ttf.png" alt="Sniglet Font" width="400">
 
 ## Further Information
 
