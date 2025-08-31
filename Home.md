@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/Turtle-Wow-turtlewow_logo_lettering.png" alt="Turtle WoW Logo" width="300">
 
-A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightReloaded* for a polished experience. *Updated: 8/28/2025*
+A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightReloaded* for a polished experience. *Updated: 8/31/2025*
 
 <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/Addons.png" alt="Addons overview" width="500">
 
