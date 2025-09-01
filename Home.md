@@ -26,7 +26,7 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 - **[AtlasLoot](https://github.com/Otari98/AtlasLoot):** Browse boss loot, enchants, crafted items, and rewards.  
   <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/AtlasLoot1.png" alt="AtlasLoot loot table" width="400">
 - **[AtlasQuest](https://github.com/Otari98/AtlasQuest):** View dungeon quests in-game.
-- **[aux-addon](https://github.com/gwetchen/aux-addon):** Best Auction House addon for Turtle WoW.
+- **[aux-addon](https://github.com/luskanek/aux-addon):** Best Auction House addon for Turtle WoW.
 - **[Bagshui](https://github.com/veechs/Bagshui):** Inventory management for Vanilla/Turtle WoW.  
   <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/BagShui.png" alt="Bagshui inventory UI" width="400">
 - **[BigWigs](https://github.com/pepopo978/BigWigs):** Boss Mods with Timer bars.
@@ -60,7 +60,7 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 - **[ProcDoc](https://github.com/wsmaxcy/ProcDoc):** Shows visuals for instant/free-cast buffs.
 - **[Rinse](https://github.com/pepopo978/Rinse):** Removes debuffs from friendly units.
 - **[sentry](https://github.com/shirsig/sentry):** Alerts for nearby PVP enemies.
-- **[SmartBuff](https://github.com/Lexiebean/SmartBuff):** Auto-buffs self/party/raid.
+- **[SmartBuff](https://github.com/Lexiebean/SmartBuff):** Auto-buffs self/party/raid. [Backup](https://github.com/Kuldebar/atoning-unifex/blob/main/SmartBuff.zip)
 - **[Tmog](https://github.com/Otari98/Tmog):** Shows transmog info on item tooltips.
 - **[TrainerSkills](https://github.com/refaim/TrainerSkills):** Access trainer frame anywhere.
 - **[TurtleMail](https://github.com/Otari98/TurtleMail):** Enhances mailbox for Turtle WoW.
