@@ -142,7 +142,7 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 
 - **[Tooltip Wrangler](https://legacy-wow.com/vanilla-addons/tooltip-wrangler/):** TTW allows the user to move and anchor the tooltips freely about the screen. 
 
-- **[VCB](https://github.com/tdymel/VCB):** Vanilla Consolidate Buff-Frames (VCB) is a smart system to manage your buffs. 
+- **[Buffalo](https://warperia.com/addon-vanilla/buffalo/):** Configure the size. location and spacing of your Buffs and Debuffs. 
 
 - **[Fizzle](https://github.com/McPewPew/Fizzle):** Shows you an items durability values above the item in your character frame. It can show you either the raw values, or a percentage value. 
 
