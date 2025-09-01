@@ -132,7 +132,7 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 
 - **[ShaguPlates](https://github.com/shagu/ShaguPlates):** Nameplate addon featuring castbars, class colors and much more. Type /splates to show the settings. 
 
-**Optional addons that will enhance DragonflightReloaded:**
+**Optional addons that will enhance DragonflightReloaded or any non-pfUI addon build.:**
 
 - **[Bongos](https://github.com/mrrosh/Bongos):** Versatile modular action bar framework to replace default bars and elements.
 
