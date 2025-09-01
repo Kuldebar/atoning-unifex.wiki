@@ -136,6 +136,12 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 
 - **[Bongos](https://github.com/mrrosh/Bongos):** Versatile modular action bar framework to replace default bars and elements.
 
+- **[Puppeteer](https://github.com/OldManAlpha/Puppeteer):** Tailored for healers, but can be a viable unit frames addon for any class and spec.
+
+  <img src="https://github.com/Kuldebar/atoning-unifex/blob/d1c597066470c267bad4595995b6a8df65c64b11/Party-Example.PNG" alt="Puppeteer Party" width="400">
+
+  <img src="https://github.com/Kuldebar/atoning-unifex/blob/d1c597066470c267bad4595995b6a8df65c64b11/puppeteer1.png" alt="Puppeteer Raid" width="400">
+
 - **[Tooltip Wrangler](https://legacy-wow.com/vanilla-addons/tooltip-wrangler/):** TTW allows the user to move and anchor the tooltips freely about the screen. 
 
 - **[VCB](https://github.com/tdymel/VCB):** Vanilla Consolidate Buff-Frames (VCB) is a smart system to manage your buffs. 
