@@ -131,7 +131,7 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 
 **Optional addons that will enhance DragonflightReloaded:**
 
-- **[Bongos](https://github.com/mrrosh/Bongos):** Movable action bar framework.
+- **[Bongos](https://github.com/mrrosh/Bongos):** Versatile modular action bar framework to replace default bars and elements.
 
 - **[Tooltip Wrangler](https://legacy-wow.com/vanilla-addons/tooltip-wrangler/):** TTW allows the user to move and anchor the tooltips freely about the screen. 
 
