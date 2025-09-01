@@ -4,7 +4,7 @@
 
 A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightReloaded* for a polished experience BUT you can choose to forgo both of those and still build a very fine UI from this list. For example, _ShaguTweaks and/or Bongos_ can improve the default Turtle UI features without reinventing it.  *Updated: 9/1/2025*
 
-<img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/Addons.png" alt="Addons overview" width="500">
+<img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/Addons.png" alt="Addons overview" width="800">
 
 > **Note:** Check each addon’s link for installation guidance. These addons and mods are compatible when used together, but ensure requirements are met if selecting individual items.
 
