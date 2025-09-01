@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/Addons.png" alt="Addons overview" width="500">
+<img src="https://github.com/Kuldebar/atoning-unifex/blob/441e9abfa97b2ad0b3e080f7fd2936ff2c0bfa71/Turtle-Wow-turtlewow_logo_lettering.png" alt="MYSTERIES OF AZEROTH">
