@@ -136,7 +136,7 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 
 - **[Bongos](https://github.com/mrrosh/Bongos):** Versatile modular action bar framework to replace default bars and elements.
 
-- **[Puppeteer](https://github.com/OldManAlpha/Puppeteer):** Unit frames addon tailored for healers or any class/spec _and healers_. An alternative to modern WoW's VuhDo, Cell, or Healbot.
+- **[Puppeteer](https://github.com/OldManAlpha/Puppeteer):** Unit frames addon tailored for healers or any class/spec. An alternative to modern WoW's VuhDo, Cell, or Healbot.
 
   <img src="https://github.com/Kuldebar/atoning-unifex/blob/d1c597066470c267bad4595995b6a8df65c64b11/Party-Example.PNG" alt="Puppeteer Party" width="400">
 
