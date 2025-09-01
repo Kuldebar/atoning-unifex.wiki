@@ -108,7 +108,7 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 
 ### Fishing
 
-- **[FishingBuddy](https://github.com/Lexiebean/FishingBuddy):** Fishing addon for Turtle WoW.
+- **[FishingBuddy](https://github.com/Lexiebean/FishingBuddy):** Fishing addon for Turtle WoW. [Backup](https://github.com/Kuldebar/atoning-unifex/blob/main/FishingBuddy.zip)
 
 ### Enchanting
 
