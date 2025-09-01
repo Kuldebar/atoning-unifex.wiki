@@ -155,7 +155,7 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 ## An Awesome UI Font
 
 - **[Sniglet](https://github.com/Kuldebar/atoning-unifex/blob/main/Sniglet.zip):** A playful, rounded font perfect for Turtle-WoW and easy on the eyes. 
-- **[Replacing Fonts Step by Step](https://www.wowhead.com/classic/guide/changing-wow-text-font)
+- **[Replacing Fonts Step by Step](https://www.wowhead.com/classic/guide/changing-wow-text-font)**
   <img src="https://github.com/Kuldebar/atoning-unifex/blob/0cbf39cc7e02f9d7fd0f481a5261fa57e3b3d656/sniglet_ttf.png" alt="Sniglet Font" width="800">
 
 ## Further Information
