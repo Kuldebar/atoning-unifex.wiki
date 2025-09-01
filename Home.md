@@ -138,9 +138,7 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 
 - **[Puppeteer](https://github.com/OldManAlpha/Puppeteer):** Unit frames addon tailored for healers or any class/spec. An alternative to modern WoW's VuhDo, Cell, or Healbot.
 
-  <img src="https://github.com/Kuldebar/atoning-unifex/blob/d1c597066470c267bad4595995b6a8df65c64b11/Party-Example.PNG" alt="Puppeteer Party" width="400">
-
-  <img src="https://github.com/Kuldebar/atoning-unifex/blob/d1c597066470c267bad4595995b6a8df65c64b11/puppeteer1.png" alt="Puppeteer Raid" width="400">
+  <img src="https://github.com/Kuldebar/atoning-unifex/blob/028f8a138ddffcc02fb7d1dd4d4a4b1fbf09e83c/Puppeteer.png" alt="Puppeteer" width="400">
 
 - **[Tooltip Wrangler](https://legacy-wow.com/vanilla-addons/tooltip-wrangler/):** TTW allows the user to move and anchor the tooltips freely about the screen. 
 
