@@ -24,16 +24,16 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 - **[Atlas](https://github.com/Otari98/Atlas):** View dungeon maps, battlegrounds, flight paths, and transports.  
   <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/Atlas.png" alt="Atlas dungeon map" width="400">
 - **[AtlasLoot](https://github.com/Otari98/AtlasLoot):** Browse boss loot, enchants, crafted items, and rewards.  
-  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/AtlasLoot1.png" alt="AtlasLoot loot table" width="400">
+  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/AtlasLoot1.png" alt="AtlasLoot loot table" width="800">
 - **[AtlasQuest](https://github.com/Otari98/AtlasQuest):** View dungeon quests in-game.
 - **[aux-addon](https://github.com/luskanek/aux-addon):** Best Auction House addon for Turtle WoW.
 - **[Bagshui](https://github.com/veechs/Bagshui):** Inventory management for Vanilla/Turtle WoW.  
-  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/BagShui.png" alt="Bagshui inventory UI" width="400">
+  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/BagShui.png" alt="Bagshui inventory UI" width="800">
 - **[BigWigs](https://github.com/pepopo978/BigWigs):** Boss Mods with Timer bars.
 - **[Cursive](https://github.com/pepopo978/Cursive):** Tracks and auto-applies curses.
 - **[CursivePlates](https://github.com/goajos/CursivePlates):** Combines Cursive DoT tracking with *pfUI* nameplates.
 - **[Flyout](https://github.com/luskanek/Flyout):** Mimics later expansion flyout feature for action bars.  
-  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/Flyout.png" alt="Flyout action bar" width="400">
+  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/Flyout.png" alt="Flyout action bar" width="800">
 - **[Friend-O-Tron](https://github.com/refaim/Friend-O-Tron):** Syncs friend lists across characters.
 - **[GentleGC](https://github.com/MarcelineVQ/GentleGC):** Reduces game pauses by clearing garbage.
 - **[HatTrick](https://github.com/vakos1/HatTrick):** Adds cloak/helm checkbox in Character frame.
@@ -49,14 +49,14 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 - **[MobStats](https://github.com/refaim/MobStats):** Shows mob stats in tooltips.
 - **[ModernMapMarkers](https://github.com/tilare/ModernMapMarkers):** Marks dungeons, raids, and transports on map.
 - **[pfQuest](https://github.com/shagu/pfQuest):** Quest helper and database.  
-  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/pfQuest.png" alt="pfQuest quest tracker" width="400">
+  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/pfQuest.png" alt="pfQuest quest tracker" width="800">
 - **[pfQuest-turtle](https://github.com/shagu/pfQuest-turtle):** Turtle WoW support for *pfQuest*.
 - **[pfUI](https://github.com/shagu/pfUI):** *Replaces default UI with highly customizable options, provides a comprehensive level of functionality.*  
-  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/pfUI.png" alt="pfUI custom UI" width="400">
+  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/pfUI.png" alt="pfUI custom UI" width="800">
 - **[pfUI-turtle](https://github.com/doorknob6/pfUI-turtle):** Adds Turtle WoW skins and class behaviors for *pfUI*.
 - **[PizzaSlices](https://github.com/Pizzahawaiii/PizzaSlices):** Adds ring menu without using action buttons.  
-  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/PizzaSlices.jpg" alt="PizzaSlices ring menu 1" width="400">  
-  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/PizzaSlices2.jpg" alt="PizzaSlices ring menu 2" width="400">
+  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/PizzaSlices.jpg" alt="PizzaSlices ring menu 1" width="800">  
+  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/PizzaSlices2.jpg" alt="PizzaSlices ring menu 2" width="800">
 - **[ProcDoc](https://github.com/wsmaxcy/ProcDoc):** Shows visuals for instant/free-cast buffs.
 - **[Rinse](https://github.com/pepopo978/Rinse):** Removes debuffs from friendly units.
 - **[sentry](https://github.com/shirsig/sentry):** Alerts for nearby PVP enemies.
@@ -77,7 +77,7 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 - **[NampowerSettings](https://github.com/pepopo978/Nampowersettings):** In-game settings for Nampower mod.
 - **[perf_boost mod](https://github.com/pepopo978/perf_boost):** Optimizes performance with render distance controls for better FPS.
 - **[PerfBoostSettings](https://github.com/pepopo978/PerfBoostSettings):** Configuration for perf_boost mod.  
-  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/Mod_Dlls.png" alt="Special mods settings" width="400">
+  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/Mod_Dlls.png" alt="Special mods settings" width="800">
 
 ---
 
@@ -104,7 +104,7 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 ### Healer
 
 - **[QuickHeal](https://github.com/jrc13245/QuickHeal):** Heals without manual targeting or deselecting enemies.  
-  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/QuickHeal.png" alt="QuickHeal healing UI" width="400">
+  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/QuickHeal.png" alt="QuickHeal UI" width="800">
 
 ### Fishing
 
@@ -124,7 +124,7 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 
 [Backup](https://github.com/Kuldebar/atoning-unifex/blob/main/-DragonflightReloaded-main.zip)
 
-  <img src="https://github.com/Kuldebar/atoning-unifex/blob/0cbf39cc7e02f9d7fd0f481a5261fa57e3b3d656/DFR.jpg" alt="Dragonflight Reloaded 2 UI" width="400">
+  <img src="https://github.com/Kuldebar/atoning-unifex/blob/0cbf39cc7e02f9d7fd0f481a5261fa57e3b3d656/DFR.jpg" alt="Dragonflight Reloaded 2 UI" width="800">
 
 - **[ShaguTweaks](https://github.com/shagu/ShaguTweaks):** A collection of tweaks and enhancements to the Default UI. 
 
@@ -138,7 +138,7 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 
 - **[Puppeteer](https://github.com/OldManAlpha/Puppeteer):** Unit frames addon tailored for healers or any class/spec. An alternative to modern WoW's VuhDo, Cell, or Healbot.
 
-  <img src="https://github.com/Kuldebar/atoning-unifex/blob/028f8a138ddffcc02fb7d1dd4d4a4b1fbf09e83c/Puppeteer.png" alt="Puppeteer" width="400">
+  <img src="https://github.com/Kuldebar/atoning-unifex/blob/028f8a138ddffcc02fb7d1dd4d4a4b1fbf09e83c/Puppeteer.png" alt="Puppeteer" width="800">
 
 - **[Tooltip Wrangler](https://legacy-wow.com/vanilla-addons/tooltip-wrangler/):** TTW allows the user to move and anchor the tooltips freely about the screen. 
 
@@ -155,7 +155,7 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 ## An Awesome UI Font
 
 - **[Sniglet](https://github.com/Kuldebar/atoning-unifex/blob/main/Sniglet.zip):** A playful, rounded font perfect for Turtle-WoW and easy on the eyes. 
-  <img src="https://github.com/Kuldebar/atoning-unifex/blob/0cbf39cc7e02f9d7fd0f481a5261fa57e3b3d656/sniglet_ttf.png" alt="Sniglet Font" width="400">
+  <img src="https://github.com/Kuldebar/atoning-unifex/blob/0cbf39cc7e02f9d7fd0f481a5261fa57e3b3d656/sniglet_ttf.png" alt="Sniglet Font" width="800">
 
 ## Further Information
 
