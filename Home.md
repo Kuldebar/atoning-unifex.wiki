@@ -1,6 +1,6 @@
 # Kuldebar's Preferred Addons and Mods for Turtle WoW
 
-<img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/Turtle-Wow-turtlewow_logo_lettering.png" alt="Turtle WoW Logo" width="300">
+<img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/Turtle-Wow-turtlewow_logo_lettering.png" alt="Turtle WoW Logo" width="800">
 
 A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightReloaded* for a polished experience BUT you can choose to forgo both of those and still build a very fine UI from this list. For example, _ShaguTweaks and/or Bongos_ can improve the default Turtle UI features without reinventing it.  *Updated: 9/1/2025*
 
@@ -155,6 +155,7 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 ## An Awesome UI Font
 
 - **[Sniglet](https://github.com/Kuldebar/atoning-unifex/blob/main/Sniglet.zip):** A playful, rounded font perfect for Turtle-WoW and easy on the eyes. 
+- **[Replacing Fonts Step by Step](https://www.wowhead.com/classic/guide/changing-wow-text-font)
   <img src="https://github.com/Kuldebar/atoning-unifex/blob/0cbf39cc7e02f9d7fd0f481a5261fa57e3b3d656/sniglet_ttf.png" alt="Sniglet Font" width="800">
 
 ## Further Information
