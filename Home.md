@@ -26,6 +26,7 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 - **[AtlasLoot](https://github.com/Otari98/AtlasLoot):** Browse boss loot, enchants, crafted items, and rewards.  
   <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/AtlasLoot1.png" alt="AtlasLoot loot table" width="800">
 - **[AtlasQuest](https://github.com/Otari98/AtlasQuest):** View dungeon quests in-game.
+- **[AutoDB2](https://github.com/refaim/AutoDB2):** For pfQuest users who wish to automatically execute /db query upon logging into game - this will prevent quest de-syncs and glitches.
 - **[aux-addon](https://github.com/luskanek/aux-addon):** Best Auction House addon for Turtle WoW.
 - **[Bagshui](https://github.com/veechs/Bagshui):** Inventory management for Vanilla/Turtle WoW.  
   <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/BagShui.png" alt="Bagshui inventory UI" width="800">
