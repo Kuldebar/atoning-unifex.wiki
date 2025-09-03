@@ -150,7 +150,7 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 
 - **[EquipCompare](https://legacy-wow.com/vanilla-addons/equipcompare/):** Compare items easily with ones you have equipped. 
 
-- **[AutoRepair KC](https://legacy-wow.com/vanilla-addons/autorepair-kc/):** Attempts to Auto Repair your equipment when you visit an able vendor. 
+- **[vPeddler](https://github.com/ZythDr/vPeddler):** A relatively sophisticated junk seller addon that focuses on Qaulity-of-Life features and ease of use. 
 
 ---
 
