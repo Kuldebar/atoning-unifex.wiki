@@ -56,7 +56,7 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 - **[pfUI](https://github.com/shagu/pfUI):** *Replaces default UI with highly customizable options, provides a comprehensive level of functionality.*  
   <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/pfUI.png" alt="pfUI custom UI" width="800">
 - **[pfUI-turtle](https://github.com/doorknob6/pfUI-turtle):** Adds Turtle WoW skins and class behaviors for *pfUI*.
-- **[PizzaSlices](https://github.com/Pizzahawaiii/PizzaSlices):** Adds ring menu without using action buttons.  
+- **[PizzaSlices](https://github.com/luskanek/PizzaSlices):** Adds ring menu without using action buttons.  
   <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/PizzaSlices.jpg" alt="PizzaSlices ring menu 1" width="800">  
   <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/PizzaSlices2.jpg" alt="PizzaSlices ring menu 2" width="800">
 - **[ProcDoc](https://github.com/wsmaxcy/ProcDoc):** Shows visuals for instant/free-cast buffs.
