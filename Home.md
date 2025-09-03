@@ -59,8 +59,8 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 - **[PizzaSlices](https://github.com/luskanek/PizzaSlices):** Adds ring menu without using action buttons.  
   <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/PizzaSlices.jpg" alt="PizzaSlices ring menu 1" width="800">  
   <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/PizzaSlices2.jpg" alt="PizzaSlices ring menu 2" width="800">
-- **[ProcDoc](https://github.com/wsmaxcy/ProcDoc):** Shows visuals for instant/free-cast buffs.
-- **[Rinse](https://github.com/pepopo978/Rinse):** Removes debuffs from friendly units.
+- **[ProcDoc](https://github.com/lioryx/ProcDoc):** Shows visuals for instant/free-cast buffs.
+- **[Rinse](https://github.com/Otari98/Rinse):** Removes debuffs from friendly units.
 - **[sentry](https://github.com/shirsig/sentry):** Alerts for nearby PVP enemies.
 - **[SmartBuff](https://github.com/Lexiebean/SmartBuff):** Auto-buffs self/party/raid. [Backup](https://github.com/Kuldebar/atoning-unifex/blob/main/SmartBuff.zip)
 - **[Tmog](https://github.com/Otari98/Tmog):** Shows transmog info on item tooltips.
