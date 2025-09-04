@@ -37,7 +37,7 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 - **[FlightPath-Turtle](https://github.com/tilare/FlightPath-Turtle):** Records flight times and costs and provides flight statistics.
   <img src="https://github.com/Kuldebar/atoning-unifex/blob/main/Flight_Path.jpg" alt="FlightPath" width="800">
 - **[Flyout](https://github.com/luskanek/Flyout):** Mimics later expansion flyout feature for action bars.  
-  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/Flyout.png" alt="Flyout action bar" width="800">
+  <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/FlyOut1.png" alt="Flyout action bar" width="800">
 - **[Friend-O-Tron](https://github.com/refaim/Friend-O-Tron):** Syncs friend lists across characters.
 - **[GentleGC](https://github.com/MarcelineVQ/GentleGC):** Reduces game pauses by clearing garbage.
 - **[HatTrick](https://github.com/vakos1/HatTrick):** Adds cloak/helm checkbox in Character frame.
