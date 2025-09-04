@@ -151,6 +151,12 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 
 - **[EquipCompare](https://legacy-wow.com/vanilla-addons/equipcompare/):** Compare items easily with ones you have equipped. 
 
+- **[CompareStats](https://github.com/McPewPew/CompareStats):** Determine the overall stat changes a piece of equipment will have before equipping it.
+
+- **[ModernFocusFrame](https://github.com/Abstr4ctz/ModernFocusFrame/):** ModernFocusFrame is a customizable focus frame addon.
+
+- **[Vanilla Rating Buster](https://github.com/kxseven/VanillaRatingBuster/):** It uses the BonusScanner AddOn to get bonuses, including enchants for an item and then uses the stat weights for your class to calculate an overall rating.
+
 - **[vPeddler](https://github.com/ZythDr/vPeddler):** A relatively sophisticated junk seller addon that focuses on Qaulity-of-Life features and ease of use. 
 
 ---
