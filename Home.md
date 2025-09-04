@@ -34,13 +34,14 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 - **[BigWigs](https://github.com/pepopo978/BigWigs):** Boss Mods with Timer bars.
 - **[Cursive](https://github.com/pepopo978/Cursive):** Tracks and auto-applies curses.
 - **[CursivePlates](https://github.com/goajos/CursivePlates):** Combines Cursive DoT tracking with *pfUI* nameplates.
+- **[FlightPath-Turtle](https://github.com/tilare/FlightPath-Turtle):** Records flight times and costs and provides flight statistics.
+  <img src="https://github.com/Kuldebar/atoning-unifex/blob/main/Flight_Path.jpg" alt="FlightPath" width="800">
 - **[Flyout](https://github.com/luskanek/Flyout):** Mimics later expansion flyout feature for action bars.  
   <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/Flyout.png" alt="Flyout action bar" width="800">
 - **[Friend-O-Tron](https://github.com/refaim/Friend-O-Tron):** Syncs friend lists across characters.
 - **[GentleGC](https://github.com/MarcelineVQ/GentleGC):** Reduces game pauses by clearing garbage.
 - **[HatTrick](https://github.com/vakos1/HatTrick):** Adds cloak/helm checkbox in Character frame.
 - **[Lern2Spell](https://github.com/mrrosh/Lern2Spell):** Auto-upgrades spells on action bars.
-- **[LevelRange-Turtle](https://github.com/Spartelfant/LevelRange-Turtle):** Shows zone levels and instances on World Map.
 - **[LibCraftingProfessions-1.0](https://github.com/refaim/LibCraftingProfessions-1.0):** Universal interface for crafting professions.
 - **[Magnify](https://github.com/luskanek/Magnify):** Zooms the world map in/out.
 - **[MasterTradeSkills](https://github.com/refaim/MasterTradeSkills):** Enhances trade skill tooltips.
@@ -59,7 +60,7 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 - **[PizzaSlices](https://github.com/luskanek/PizzaSlices):** Adds ring menu without using action buttons.  
   <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/PizzaSlices.jpg" alt="PizzaSlices ring menu 1" width="800">  
   <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/PizzaSlices2.jpg" alt="PizzaSlices ring menu 2" width="800">
-- **[ProcDoc](https://github.com/lioryx/ProcDoc):** Shows visuals for instant/free-cast buffs.
+- **[ProcDoc](https://github.com/ERitzman/ProcDoc):** Shows visuals for instant/free-cast buffs.
 - **[Rinse](https://github.com/Otari98/Rinse):** Removes debuffs from friendly units.
 - **[sentry](https://github.com/shirsig/sentry):** Alerts for nearby PVP enemies.
 - **[SmartBuff](https://github.com/Lexiebean/SmartBuff):** Auto-buffs self/party/raid. [Backup](https://github.com/Kuldebar/atoning-unifex/blob/main/SmartBuff.zip)
@@ -110,7 +111,7 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 
 ### Fishing
 
-- **[FishingBuddy](https://github.com/Lexiebean/FishingBuddy):** Fishing addon for Turtle WoW. [Backup](https://github.com/Kuldebar/atoning-unifex/blob/main/FishingBuddy.zip)
+- **[FishingBuddy](https://github.com/ERitzman/FishingBuddy):** Fishing addon for Turtle WoW. [Backup](https://github.com/Kuldebar/atoning-unifex/blob/main/FishingBuddy.zip)
 
 ### Enchanting
 
