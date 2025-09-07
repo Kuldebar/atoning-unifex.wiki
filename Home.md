@@ -13,6 +13,7 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 - [Special Mods and Related Addons](#special-mods-and-related-addons)
 - [Class/Profession/Role Specific Addons](#classprofessionrole-specific-addons)
 - [Alternative to pfUI](#alternative-to-pfui)
+- [Additional Addons](#additional-addons)
 - [An Awesome UI Font](#an-awesome-ui-font)
 - [Further Information](#further-information)
 
@@ -135,6 +136,7 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 
 - **[ShaguPlates](https://github.com/shagu/ShaguPlates):** Nameplate addon featuring castbars, class colors and much more. Type /splates to show the settings. 
 
+## Additional Addons
 **Optional addons that will enhance DragonflightReloaded or any non-pfUI addon build.:**
 
 - **[Bongos](https://github.com/mrrosh/Bongos):** Versatile modular action bar framework to replace default bars and elements. **[Alternate Link to Bongos](https://github.com/MarcelineVQ/Bongos)**
