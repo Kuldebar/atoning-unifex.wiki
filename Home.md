@@ -149,6 +149,8 @@ If you prefer a modern _yet more classic_ UI alternative to *pfUI*, try *Dragonf
 
 - **[Fizzle](https://github.com/McPewPew/Fizzle):** Shows you an items durability values above the item in your character frame. It can show you either the raw values, or a percentage value. 
 
+- **[GryllsExpBar](https://github.com/Kuldebar/atoning-unifex/blob/main/GryllsExpBar.zip):** Experience and Reputation Bar. 
+
 - **[EquipCompare](https://legacy-wow.com/vanilla-addons/equipcompare/):** Compare items easily with ones you have equipped. 
 
 - **[CompareStats](https://github.com/McPewPew/CompareStats):** Determine the overall stat changes a piece of equipment will have before equipping it.
