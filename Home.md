@@ -35,7 +35,7 @@ A curated list for Turtle WoW players, centered around *pfUI* or *DragonflightRe
 - **[BigWigs](https://github.com/pepopo978/BigWigs):** Boss Mods with Timer bars.
 - **[Cursive](https://github.com/pepopo978/Cursive):** Tracks and auto-applies curses.
 - **[CursivePlates](https://github.com/goajos/CursivePlates):** Combines Cursive DoT tracking with *pfUI* nameplates.
-- **[FlightPath-Turtle](https://github.com/tilare/FlightPath-Turtle):** Records flight times and costs and provides flight statistics.
+- **[FlightTracker](https://github.com/tilare/FlightTracker):** Records flight times and costs and provides flight statistics.
   <img src="https://github.com/Kuldebar/atoning-unifex/blob/main/Flight_Path.jpg" alt="FlightPath" width="800">
 - **[Flyout](https://github.com/luskanek/Flyout):** Mimics later expansion flyout feature for action bars.  
   <img src="https://raw.githubusercontent.com/Kuldebar/atoning-unifex/main/FlyOut1.png" alt="Flyout action bar" width="800">
